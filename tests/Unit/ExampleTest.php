@@ -1,7 +1,8 @@
 <?php
 
-namespace Sigmarius\LaravelDevtools\Tests;
-use Orchestra\Testbench\TestCase;
+namespace Sigmarius\LaravelDevtools\Tests\Unit;
+
+use Sigmarius\LaravelDevtools\Tests\TestCase;
 
 class ExampleTest extends TestCase
 {

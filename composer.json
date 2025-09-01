@@ -1,29 +1,36 @@
 {
-    "name": "sigmarius/laravel-devtools",
-    "description": "A set of tools for working with Laravel",
-    "version": "1.0.0",
-    "type": "library",
-    "license": "MIT",
-    "autoload": {
-        "psr-4": {
-            "Sigmarius\\LaravelDevtools\\": "src/"
-        }
-    },
-    "autoload-dev": {
-      "psr-4": {
-        "Sigmarius\\LaravelDevtools\\Tests\\": "tests/"
-      }
-    },
-    "authors": [
-        {
-            "name": "Anastasya Mokeeva",
-            "email": "aamokeeva@gmail.com"
-        }
-    ],
-    "require": {
-      "php": "^8.0"
-    },
-    "require-dev": {
-        "orchestra/testbench": "^10.6"
+  "name": "sigmarius/laravel-devtools",
+  "description": "A set of tools for working with Laravel",
+  "version": "1.0.0",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Sigmarius\\LaravelDevtools\\": "src/"
     }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Sigmarius\\LaravelDevtools\\Tests\\": "tests/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Anastasya Mokeeva",
+      "email": "aamokeeva@gmail.com"
+    }
+  ],
+  "require": {
+    "php": "^8.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^10.6"
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Sigmarius\\LaravelDevtools\\Providers\\LaravelDevtoolsProvider"
+      ]
+    }
+  }
 }
